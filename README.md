@@ -1,4 +1,4 @@
-# Santiago Bauer — Engineering Portfolio
+# Santiago Bauer
 
 Portfolio profesional estático, desarrollado con HTML, CSS y JavaScript, preparado para GitHub Pages.
 
