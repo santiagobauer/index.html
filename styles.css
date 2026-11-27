@@ -64,3 +64,350 @@ body[data-theme="dark"] .theme-toggle {border-color:var(--line)}
   .theme-label {display:none}
   .theme-toggle {padding:5px 7px}
 }
+
+
+/* =========================================================
+   DARK MODE — BLACK / HIGH CONTRAST / ALTERNATE PALETTE
+   Independent visual identity from the light theme.
+   ========================================================= */
+body[data-theme="dark"] {
+  --paper: #05070d;
+  --paper-deep: #0a1020;
+  --ink: #f3f6ff;
+  --muted: #b5bfd5;
+  --line: #26334d;
+  --orange: #ff4fd8;       /* electric magenta */
+  --orange-dark: #ff75e4;
+  --teal: #39e6d0;         /* turquoise */
+  --blue: #6ea8ff;         /* electric blue */
+  --ochre: #d5ff5f;        /* acid lime */
+  --violet: #b99aff;
+  --dark: #03050a;
+  --dark-soft: #0b1222;
+  --white: #f7f9ff;
+  color: var(--ink);
+  background: #05070d;
+  color-scheme: dark;
+}
+
+/* Main canvas and alternating section surfaces */
+body[data-theme="dark"] .header {
+  background: rgba(5, 7, 13, .94);
+  border-color: #26334d;
+}
+body[data-theme="dark"] .header nav a,
+body[data-theme="dark"] .header nav .nav-cta,
+body[data-theme="dark"] .brand small,
+body[data-theme="dark"] .eyebrow,
+body[data-theme="dark"] .lead,
+body[data-theme="dark"] .prose p,
+body[data-theme="dark"] .heading-note,
+body[data-theme="dark"] .project-body > p:not(.meta),
+body[data-theme="dark"] .skills p,
+body[data-theme="dark"] .timeline article p,
+body[data-theme="dark"] .timeline article b,
+body[data-theme="dark"] .contact-grid > div > p,
+body[data-theme="dark"] .aside-note,
+body[data-theme="dark"] .tools span,
+body[data-theme="dark"] .meta,
+body[data-theme="dark"] .footnote,
+body[data-theme="dark"] .contact-note {
+  color: #b5bfd5;
+}
+body[data-theme="dark"] .header nav a:hover,
+body[data-theme="dark"] .header nav .nav-cta:hover {
+  color: #39e6d0;
+}
+body[data-theme="dark"] .menu {
+  color: #f3f6ff;
+}
+body[data-theme="dark"] .header nav {
+  background: #080c16;
+  border-color: #26334d;
+}
+body[data-theme="dark"] .section,
+body[data-theme="dark"] .contact {
+  background: #05070d;
+}
+body[data-theme="dark"] .projects,
+body[data-theme="dark"] .trajectory {
+  background: #0a1020;
+}
+body[data-theme="dark"] .manifesto,
+body[data-theme="dark"] .research,
+body[data-theme="dark"] footer {
+  background: #020409;
+  color: #f3f6ff;
+}
+
+/* Typography and vivid accent hierarchy */
+body[data-theme="dark"] .hero h1 em,
+body[data-theme="dark"] .heading h2 em,
+body[data-theme="dark"] .research h2 em,
+body[data-theme="dark"] .contact h2 em {
+  color: #39e6d0;
+}
+body[data-theme="dark"] .kicker,
+body[data-theme="dark"] .section:nth-of-type(odd) .kicker,
+body[data-theme="dark"] .skills article > small,
+body[data-theme="dark"] .tools b,
+body[data-theme="dark"] .timeline article > small {
+  color: #d5ff5f;
+}
+body[data-theme="dark"] .eyebrow i {
+  background: #d5ff5f;
+  box-shadow: 0 0 12px #d5ff5f80;
+}
+body[data-theme="dark"] .brand b span,
+body[data-theme="dark"] .footer-brand span {
+  color: #ff4fd8;
+}
+body[data-theme="dark"] .manifesto .kicker,
+body[data-theme="dark"] .research .kicker {
+  color: #ff4fd8;
+}
+body[data-theme="dark"] .manifesto em {
+  color: #39e6d0;
+}
+
+/* Hero technical illustration */
+body[data-theme="dark"] .hero-visual {
+  background: #0a1020;
+  border-color: #34476b;
+}
+body[data-theme="dark"] .hero-visual:before,
+body[data-theme="dark"] .hero-visual:after {
+  background: #6ea8ff35;
+}
+body[data-theme="dark"] .orbit {
+  border-color: #6ea8ff9c;
+}
+body[data-theme="dark"] .orbit-b {
+  border-color: #ff4fd8c9;
+}
+body[data-theme="dark"] .core {
+  background: #d5ff5f;
+  color: #05070d;
+  box-shadow: 15px 15px #39e6d01c;
+}
+body[data-theme="dark"] .core small:last-child {
+  color: #253014;
+}
+body[data-theme="dark"] .bars i {
+  background: #ff4fd8;
+}
+body[data-theme="dark"] .bars i:nth-child(2),
+body[data-theme="dark"] .bars i:nth-child(4) {
+  background: #39e6d0;
+}
+body[data-theme="dark"] .cross {
+  border-color: #d5ff5f;
+}
+body[data-theme="dark"] .visual-meta,
+body[data-theme="dark"] .visual-bottom,
+body[data-theme="dark"] .visual-index {
+  color: #c3d0ed;
+}
+body[data-theme="dark"] .visual-index b {
+  color: #ff4fd8;
+}
+
+/* Project cards and their individual illustrations */
+body[data-theme="dark"] .project,
+body[data-theme="dark"] .project-body {
+  background: #0c1426;
+  border-color: #2b3b5b;
+}
+body[data-theme="dark"] .project h3 {
+  color: #f3f6ff;
+}
+body[data-theme="dark"] .art {
+  background: #111d35;
+  color: #f3f6ff;
+}
+body[data-theme="dark"] .art.flash,
+body[data-theme="dark"] .art.comms {
+  background: #101a31;
+}
+body[data-theme="dark"] .art.sd {
+  background: #122a36;
+  color: #f3f6ff;
+}
+body[data-theme="dark"] .art.power {
+  background: #1b1735;
+}
+body[data-theme="dark"] .art > small,
+body[data-theme="dark"] .art-no,
+body[data-theme="dark"] .bus {
+  color: #39e6d0;
+}
+body[data-theme="dark"] .chip {
+  background: #162b3b;
+  border-color: #39e6d0;
+  color: #f3f6ff;
+  box-shadow: 13px 13px #02040980;
+}
+body[data-theme="dark"] .chip strong,
+body[data-theme="dark"] .sdcard span {
+  color: #ff4fd8;
+}
+body[data-theme="dark"] .sdcard {
+  background: #d5ff5f;
+  color: #05070d;
+  box-shadow: 12px 15px #02040980;
+}
+body[data-theme="dark"] .sdcard span,
+body[data-theme="dark"] .sdcard small {
+  color: #243014;
+}
+body[data-theme="dark"] .wave {
+  border-color: #ff4fd8;
+  background: repeating-linear-gradient(90deg, transparent 0 7px, #ff4fd8 7px 9px, transparent 9px 15px);
+}
+body[data-theme="dark"] .power-chip {
+  background: #39e6d0;
+  color: #05070d;
+}
+body[data-theme="dark"] .power-chip b {
+  color: #71145e;
+}
+body[data-theme="dark"] .circuit {
+  border-color: #6ea8ff;
+}
+body[data-theme="dark"] .signal i {
+  border-color: #39e6d0;
+}
+body[data-theme="dark"] .signal i:nth-child(2) {
+  border-color: #ff4fd8;
+}
+body[data-theme="dark"] .tags span {
+  border-color: #3a527d;
+  color: #d6e2ff;
+}
+body[data-theme="dark"] .project:nth-child(4n+1) .art-no { color: #ff4fd8; }
+body[data-theme="dark"] .project:nth-child(4n+2) .art-no { color: #39e6d0; }
+body[data-theme="dark"] .project:nth-child(4n+3) .art-no { color: #6ea8ff; }
+body[data-theme="dark"] .project:nth-child(4n+4) .art-no { color: #d5ff5f; }
+body[data-theme="dark"] .detail,
+body[data-theme="dark"] .project-detail {
+  border-color: #26334d;
+}
+
+/* Lists, timeline, controls and links */
+body[data-theme="dark"] .interests {
+  border-color: #39e6d0;
+}
+body[data-theme="dark"] .interests li,
+body[data-theme="dark"] .skills,
+body[data-theme="dark"] .skills article,
+body[data-theme="dark"] .timeline,
+body[data-theme="dark"] .timeline article {
+  border-color: #26334d;
+}
+body[data-theme="dark"] .skills article:nth-child(2) small { color: #39e6d0; }
+body[data-theme="dark"] .skills article:nth-child(3) small { color: #6ea8ff; }
+body[data-theme="dark"] .skills article:nth-child(4) small { color: #d5ff5f; }
+body[data-theme="dark"] .skills article:nth-child(5) small { color: #b99aff; }
+body[data-theme="dark"] .skills article > b {
+  color: #6ea8ff;
+}
+body[data-theme="dark"] .button {
+  background: #d5ff5f;
+  color: #05070d;
+}
+body[data-theme="dark"] .button b {
+  color: #35102f;
+}
+body[data-theme="dark"] .button:hover {
+  background: #ff4fd8;
+  color: #05070d;
+}
+body[data-theme="dark"] .underlink {
+  border-color: #39e6d0;
+  color: #f3f6ff;
+}
+body[data-theme="dark"] .lang-btn.active {
+  color: #d5ff5f;
+}
+body[data-theme="dark"] .language-switch {
+  color: #9eacc8;
+}
+body[data-theme="dark"] .theme-toggle {
+  color: #f3f6ff;
+  border-color: #51658d;
+  background: #0c1426;
+}
+body[data-theme="dark"] .theme-icon {
+  color: #d5ff5f;
+}
+body[data-theme="dark"] .research-grid > div:nth-child(2) > p {
+  color: #c3cde2;
+}
+body[data-theme="dark"] .research .tags span {
+  border-color: #3a527d;
+  color: #d6e2ff;
+}
+body[data-theme="dark"] .coordinates {
+  color: #ff4fd8;
+}
+body[data-theme="dark"] footer {
+  border-top: 1px solid #26334d;
+}
+body[data-theme="dark"] footer small {
+  color: #9eacc8;
+}
+body[data-theme="dark"] .hero-foot {
+  color: #8190ad;
+}
+
+/* Keyboard focus remains visible in either theme */
+body[data-theme="dark"] a:focus-visible,
+body[data-theme="dark"] button:focus-visible {
+  outline: 2px solid #d5ff5f;
+  outline-offset: 4px;
+}
+
+
+/* Smooth visual transitions between the two independent themes */
+body, body * {
+  transition-property: background-color, color, border-color, box-shadow, fill, stroke;
+  transition-duration: 260ms;
+  transition-timing-function: ease;
+}
+body *::before, body *::after {
+  transition-property: background-color, border-color, opacity, box-shadow;
+  transition-duration: 260ms;
+  transition-timing-function: ease;
+}
+/* Scroll reveal motion */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 680ms cubic-bezier(.2,.7,.2,1),
+              transform 680ms cubic-bezier(.2,.7,.2,1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.project:hover,
+.skills article:hover {
+  transform: translateY(-4px);
+}
+.button, .nav-cta, .lang-btn, .theme-toggle, .underlink {
+  transition: color 220ms ease, background-color 220ms ease,
+              border-color 220ms ease, transform 220ms ease,
+              box-shadow 220ms ease;
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
