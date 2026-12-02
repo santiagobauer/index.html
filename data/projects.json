@@ -1,0 +1,120 @@
+{
+  "projects": [
+    {
+      "id": "flash-tester-suite",
+      "name": "Flash Tester Suite",
+      "category": "software",
+      "type": {
+        "es": "SOFTWARE / EMBEBIDOS",
+        "en": "SOFTWARE / EMBEDDED"
+      },
+      "status": {
+        "es": "EN DESARROLLO",
+        "en": "IN DEVELOPMENT"
+      },
+      "technologies": [
+        "Python",
+        "RP2040",
+        "SPI Flash",
+        "Data analysis"
+      ],
+      "summary": {
+        "es": "Plataforma de ensayo para memorias SPI Flash con patrones de datos, operaciones de lectura, escritura y borrado, y registro de resultados por bloque.",
+        "en": "A test platform for SPI Flash memory, using data patterns, read, write and erase operations, and block-level result logging."
+      },
+      "detail": {
+        "es": "El proyecto combina firmware de prueba, comunicación con hardware basado en RP2040 y herramientas de procesamiento para organizar evidencias y generar informes. Algunas funciones de auditoría y retención forman parte de la evolución del sistema.",
+        "en": "The project combines test firmware, communication with RP2040-based hardware and processing tools to organize evidence and generate reports. Some audit and retention capabilities are part of the system's ongoing development."
+      },
+      "statusKey": "development",
+      "visual": "memory"
+    },
+    {
+      "id": "microfts-sd",
+      "name": "MicroFTS_SD",
+      "category": "electronics",
+      "type": {
+        "es": "ELECTRÓNICA / ENSAYO",
+        "en": "ELECTRONICS / TESTING"
+      },
+      "status": {
+        "es": "EXPERIMENTAL",
+        "en": "EXPERIMENTAL"
+      },
+      "technologies": [
+        "Python",
+        "SD / microSD",
+        "Benchmark",
+        "SHA-256"
+      ],
+      "summary": {
+        "es": "Herramienta experimental para evaluar rendimiento e integridad de medios SD y microSD mediante ensayos y reportes comparativos.",
+        "en": "An experimental tool for evaluating SD and microSD media performance and integrity through tests and comparative reports."
+      },
+      "detail": {
+        "es": "Incluye pruebas de lectura y escritura, análisis de rendimiento y verificación de integridad de muestras. No constituye una certificación de autenticidad ni una evaluación formal de conformidad con SDA.",
+        "en": "Includes read and write tests, performance analysis and sample integrity checks. It is not an authenticity certification or a formal SDA compliance assessment."
+      },
+      "statusKey": "experimental",
+      "visual": "benchmark"
+    },
+    {
+      "id": "power-electronics",
+      "name": "Power Electronics",
+      "category": "electronics",
+      "type": {
+        "es": "ELECTRÓNICA / SIMULACIÓN",
+        "en": "ELECTRONICS / SIMULATION"
+      },
+      "status": {
+        "es": "EN CURSO",
+        "en": "ONGOING"
+      },
+      "technologies": [
+        "Power electronics",
+        "SPICE",
+        "MATLAB",
+        "Load analysis"
+      ],
+      "summary": {
+        "es": "Análisis y rediseño de una etapa buck basada en TPS56231, con evaluación de respuesta ante condiciones de carga variables.",
+        "en": "Analysis and redesign of a TPS56231-based buck stage, evaluating its response under variable load conditions."
+      },
+      "detail": {
+        "es": "Trabajo de estudio que combina lectura de hoja de datos, análisis de topología, simulación y evaluación de comportamiento bajo carga. Los resultados dependen del modelo y las condiciones de simulación utilizadas.",
+        "en": "An exploratory study combining datasheet review, topology analysis, simulation and evaluation under load. Results depend on the model and simulation conditions used."
+      },
+      "statusKey": "ongoing",
+      "visual": "power"
+    },
+    {
+      "id": "systems-communications",
+      "name": "Systems & Communications",
+      "category": "systems",
+      "type": {
+        "es": "SISTEMAS / INTEGRACIÓN",
+        "en": "SYSTEMS / INTEGRATION"
+      },
+      "status": {
+        "es": "EXPLORACIÓN",
+        "en": "EXPLORATION"
+      },
+      "technologies": [
+        "RS-485",
+        "Modbus",
+        "Raspberry Pi",
+        "Telemetry"
+      ],
+      "summary": {
+        "es": "Integración de dispositivos mediante interfaces seriales, RS-485 y Modbus, microcontroladores y plataformas de adquisición.",
+        "en": "Device integration using serial interfaces, RS-485 and Modbus, microcontrollers and data acquisition platforms."
+      },
+      "detail": {
+        "es": "Exploración de arquitecturas de comunicación, diagnóstico de buses, adquisición de datos y herramientas de supervisión en sistemas distribuidos.",
+        "en": "Exploration of communication architectures, bus diagnostics, data acquisition and monitoring tools for distributed systems."
+      },
+      "statusKey": "exploration",
+      "visual": "communications"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import{drawWaveform}from"./waveform-renderer.js";import{drawSpectrum}from"./spectrum-renderer.js";import{drawCircuit}from"./circuit-renderer.js";export function drawGraphic(canvas,type,time=0){({waveform:drawWaveform,spectrum:drawSpectrum,circuit:drawCircuit}[type]||drawWaveform)(canvas,time)}
